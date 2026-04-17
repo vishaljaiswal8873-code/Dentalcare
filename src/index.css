@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+  --color-medical-blue: #0ea5e9;
+  --color-medical-blue-light: rgba(14, 165, 233, 0.1);
+  --color-medical-green: #10b981;
+  --color-medical-green-light: #dcfce7;
+  
+  --color-bg-base: #f4f9fa;
+  --color-text-dark: #1e293b;
+  --color-text-light: #64748b;
+  
+  --shadow-soft: 0 10px 30px -10px rgba(14, 165, 233, 0.15);
+}
+
+@layer base {
+  body {
+    @apply font-sans text-text-dark bg-bg-base;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply text-text-dark;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/40 backdrop-blur-md border border-white/30;
+  }
+  
+  .card-natural {
+    @apply bg-white/80 backdrop-blur-md rounded-[20px] border border-white/60 shadow-soft;
+  }
+  
+  .floating-tooth-style {
+    background: linear-gradient(135deg, #fff 0%, #e0f2fe 100%);
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    box-shadow: inset -10px -10px 20px rgba(0,0,0,0.05), 10px 20px 30px rgba(0,0,0,0.1);
+  }
+}
