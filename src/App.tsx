@@ -22,6 +22,7 @@ import {
   User
 } from 'lucide-react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const FloatingIcon = ({ icon: Icon, delay = 0, className = "" }: { icon: any, delay?: number, className?: string }) => (
   <motion.div
@@ -1041,6 +1042,9 @@ export default function App() {
         <MessageCircle size={32} />
         <div className="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white group-hover:scale-125 transition-transform" />
       </motion.a>
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </div>
   );
 }
